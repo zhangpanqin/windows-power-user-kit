@@ -105,7 +105,7 @@ Set-PSReadLineKeyHandler -Key Ctrl+LeftArrow  -Function BackwardWord
 Set-PSReadLineKeyHandler -Key Ctrl+RightArrow -Function ForwardWord
 ```
 
-[我的 jandedobbeleer.omp.json](./config/ jandedobbeleer.omp.json)
+[我的 jandedobbeleer.omp.json](./config/jandedobbeleer.omp.json)
 
 #### 配置 vscode 启用 PowerShell 7
 
